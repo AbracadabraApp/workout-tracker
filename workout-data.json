@@ -884,6 +884,14 @@
       "weight": 20,
       "time1": 86,
       "time2": 67
+    },
+    {
+      "date": "2026-12-19",
+      "workout": "C",
+      "exercise": "Reverse Fly",
+      "weight": 20,
+      "time1": 77,
+      "time2": 44
     }
   ],
   "workoutDurations": {
