@@ -868,6 +868,14 @@
       "weight": 40,
       "time1": 97,
       "time2": 81
+    },
+    {
+      "date": "2026-12-19",
+      "workout": "C",
+      "exercise": "Bench Press",
+      "weight": 20,
+      "time1": 113,
+      "time2": 115
     }
   ],
   "workoutDurations": {
