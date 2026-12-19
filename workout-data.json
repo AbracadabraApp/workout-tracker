@@ -876,6 +876,14 @@
       "weight": 20,
       "time1": 113,
       "time2": 115
+    },
+    {
+      "date": "2026-12-19",
+      "workout": "C",
+      "exercise": "Skull Crusher",
+      "weight": 20,
+      "time1": 86,
+      "time2": 67
     }
   ],
   "workoutDurations": {
