@@ -892,6 +892,14 @@
       "weight": 20,
       "time1": 77,
       "time2": 44
+    },
+    {
+      "date": "2026-12-19",
+      "workout": "C",
+      "exercise": "Pullover",
+      "weight": 20,
+      "time1": 77,
+      "time2": 65
     }
   ],
   "workoutDurations": {
