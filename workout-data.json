@@ -900,6 +900,14 @@
       "weight": 20,
       "time1": 77,
       "time2": 65
+    },
+    {
+      "date": "2026-12-19",
+      "workout": "C",
+      "exercise": "DB Romanian Deadlift",
+      "weight": 40,
+      "time1": 91,
+      "time2": 79
     }
   ],
   "workoutDurations": {
